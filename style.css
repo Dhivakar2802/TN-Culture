@@ -1,0 +1,73 @@
+/* General styles for the whole page */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #FFF8E1; /* A warm, cream-colored background */
+    color: #333;
+    line-height: 1.7;
+}
+
+/* --- SECTION 1: HEADER STYLING --- */
+header {
+    background-color: #800000; /* A rich, deep maroon */
+    color: #FFF8E1; /* Cream text */
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 3em;
+    color: #DAA520; /* A temple gold color */
+}
+
+/* --- SECTION 2: MAIN CONTENT STYLING --- */
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+article {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-left: 5px solid #DAA520; /* Gold accent border */
+}
+
+article h2 {
+    font-family: 'Playfair Display', serif;
+    color: #800000; /* Maroon for headings */
+    font-size: 2em;
+    margin-top: 0;
+}
+
+article h3 {
+    font-family: 'Roboto', sans-serif;
+    color: #777;
+    font-size: 0.9em;
+    font-weight: bold;
+    margin-top: -15px;
+    text-transform: uppercase;
+}
+
+.article-image {
+    width: 100%; /* Make the image responsive */
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+/* --- SECTION 3: FOOTER STYLING --- */
+footer {
+    background-color: #800000; /* Same as the header */
+    color: #FFF8E1;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
